@@ -8,14 +8,14 @@ export const DEFAULT_COLOR_SCHEME: ColorSystemOptions = {
     palette: {
         mode: 'dark',
         primary: {
-            main: '#00a4dc'
+            main: '#bdebf4'
         },
         secondary: {
-            main: '#aa5cc3'
+            main: '#bdebf4'
         },
         background: {
-            default: '#101010',
-            paper: '#202020'
+            default: '#030405',
+            paper: '#0b0d10'
         },
         action: {
             selectedOpacity: 0.2
