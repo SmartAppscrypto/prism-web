@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="PRISM">
+  <defs>
+    <linearGradient id="edge" x1="90" y1="70" x2="430" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="0.42" stop-color="#a8c8e8"/>
+      <stop offset="0.76" stop-color="#ffffff"/>
+      <stop offset="0.9" stop-color="#40d8ff"/>
+      <stop offset="0.96" stop-color="#ff4a31"/>
+      <stop offset="1" stop-color="#ffd75a"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="145" y1="125" x2="380" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9efff" stop-opacity="0.22"/>
+      <stop offset="0.48" stop-color="#31475f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#020304" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#030405"/>
+  <path d="M145 111 405 256 145 401Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="10" stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M158 135 377 256 158 377Z" fill="none" stroke="#d8eaff" stroke-opacity="0.34" stroke-width="3"/>
+</svg>
