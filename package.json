@@ -1,7 +1,7 @@
 {
   "name": "jellyfin-web",
   "version": "12.0.0",
-  "description": "Web interface for Jellyfin",
+  "description": "PRISM web interface, based on Jellyfin Web",
   "repository": "https://github.com/jellyfin/jellyfin-web",
   "license": "GPL-2.0-or-later",
   "devDependencies": {
